@@ -1,4 +1,3 @@
-# Getting sterted with YASL
 So, YASL is Yet Another Stack Language. Every program (for now) has its own stack. Example Program in YASL:
 ```yasl
 INIT
